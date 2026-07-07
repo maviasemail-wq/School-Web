@@ -1,0 +1,433 @@
+{
+  "users": {
+    "admin-1": {
+      "id": "admin-1",
+      "name": "Principal Arthur Pendelton",
+      "email": "admin@school.com",
+      "role": "admin",
+      "passwordHash": "admin123",
+      "avatar": "https://images.unsplash.com/photo-1560250097-0b93528c311a?w=150",
+      "createdAt": "2026-07-07T13:03:42.201Z"
+    },
+    "teacher-1": {
+      "id": "teacher-1",
+      "name": "Mr. John Doe",
+      "email": "john.doe@school.com",
+      "role": "teacher",
+      "passwordHash": "teacher123",
+      "avatar": "https://images.unsplash.com/photo-1531427186611-ecfd6d936c79?w=150",
+      "subjects": [
+        "Mathematics",
+        "Physics"
+      ],
+      "classes": [
+        "Grade 10-A",
+        "Grade 11-B"
+      ],
+      "createdAt": "2026-07-07T13:03:42.201Z"
+    },
+    "teacher-2": {
+      "id": "teacher-2",
+      "name": "Mrs. Jane Smith",
+      "email": "jane.smith@school.com",
+      "role": "teacher",
+      "passwordHash": "teacher123",
+      "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150",
+      "subjects": [
+        "English",
+        "Chemistry"
+      ],
+      "classes": [
+        "Grade 10-A",
+        "Grade 12-C"
+      ],
+      "createdAt": "2026-07-07T13:03:42.201Z"
+    },
+    "student-1": {
+      "id": "student-1",
+      "name": "Alice Cooper",
+      "email": "alice@school.com",
+      "role": "student",
+      "passwordHash": "student123",
+      "avatar": "https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150",
+      "classId": "class-1",
+      "createdAt": "2026-07-07T13:03:42.201Z"
+    },
+    "student-2": {
+      "id": "student-2",
+      "name": "Bob Dylan",
+      "email": "bob@school.com",
+      "role": "student",
+      "passwordHash": "student123",
+      "avatar": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=150",
+      "classId": "class-1",
+      "createdAt": "2026-07-07T13:03:42.201Z"
+    },
+    "student-3": {
+      "id": "student-3",
+      "name": "Charlie Brown",
+      "email": "charlie@school.com",
+      "role": "student",
+      "passwordHash": "student123",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?w=150",
+      "classId": "class-2",
+      "createdAt": "2026-07-07T13:03:42.201Z"
+    },
+    "admin-mavia": {
+      "id": "admin-mavia",
+      "name": "Admin Mavia",
+      "email": "maviasemail@gmail.com",
+      "role": "admin",
+      "passwordHash": "admin123",
+      "avatar": "https://api.dicebear.com/7.x/adventurer/svg?seed=Emma",
+      "createdAt": "2026-07-07T13:27:25.471Z"
+    },
+    "user-1783431223120": {
+      "id": "user-1783431223120",
+      "name": "asim",
+      "email": "asimaccuk@gmail.com",
+      "role": "student",
+      "passwordHash": "asimxqureshi",
+      "createdAt": "2026-07-07T13:33:43.120Z",
+      "avatar": "https://api.dicebear.com/7.x/adventurer/svg?seed=asim",
+      "classId": "class-1"
+    }
+  },
+  "classes": {
+    "class-1": {
+      "id": "class-1",
+      "name": "Grade 10-A",
+      "gradeLevel": "10"
+    },
+    "class-2": {
+      "id": "class-2",
+      "name": "Grade 11-B",
+      "gradeLevel": "11"
+    },
+    "class-3": {
+      "id": "class-3",
+      "name": "Grade 12-C",
+      "gradeLevel": "12"
+    }
+  },
+  "subjects": {
+    "sub-1": {
+      "id": "sub-1",
+      "name": "Mathematics",
+      "code": "MATH10"
+    },
+    "sub-2": {
+      "id": "sub-2",
+      "name": "Physics",
+      "code": "PHYS10"
+    },
+    "sub-3": {
+      "id": "sub-3",
+      "name": "English",
+      "code": "ENGL11"
+    },
+    "sub-4": {
+      "id": "sub-4",
+      "name": "Chemistry",
+      "code": "CHEM12"
+    }
+  },
+  "assignments": {
+    "assign-1": {
+      "id": "assign-1",
+      "title": "Quadratic Equations Worksheet",
+      "description": "Solve all 10 problems on quadratic equations. Show your step-by-step working clearly for full credit.",
+      "dueDate": "2026-07-10T13:03:42.201Z",
+      "classId": "class-1",
+      "className": "Grade 10-A",
+      "subjectId": "sub-1",
+      "subjectName": "Mathematics",
+      "teacherId": "teacher-1",
+      "teacherName": "Mr. John Doe",
+      "totalMarks": 100,
+      "files": [
+        {
+          "name": "quad_equations_problems.pdf",
+          "url": "#",
+          "size": 1245000
+        }
+      ],
+      "teacherNotes": "Remember the quadratic formula: x = (-b ± √(b² - 4ac)) / 2a",
+      "createdAt": "2026-07-06T13:03:42.201Z"
+    },
+    "assign-2": {
+      "id": "assign-2",
+      "title": "Newton's Laws Lab Report",
+      "description": "Complete and submit your lab report on the experiments regarding Newton's Second Law of Motion.",
+      "dueDate": "2026-07-12T13:03:42.201Z",
+      "classId": "class-1",
+      "className": "Grade 10-A",
+      "subjectId": "sub-2",
+      "subjectName": "Physics",
+      "teacherId": "teacher-1",
+      "teacherName": "Mr. John Doe",
+      "totalMarks": 100,
+      "files": [
+        {
+          "name": "newton_laws_guidelines.pdf",
+          "url": "#",
+          "size": 980000
+        }
+      ],
+      "createdAt": "2026-07-05T13:03:42.201Z"
+    },
+    "assign-3": {
+      "id": "assign-3",
+      "title": "Shakespearean Essay",
+      "description": "Write an analytical essay on the theme of ambition in Macbeth. Maximum 1500 words.",
+      "dueDate": "2026-07-06T13:03:42.201Z",
+      "classId": "class-1",
+      "className": "Grade 10-A",
+      "subjectId": "sub-3",
+      "subjectName": "English",
+      "teacherId": "teacher-2",
+      "teacherName": "Mrs. Jane Smith",
+      "totalMarks": 100,
+      "files": [
+        {
+          "name": "macbeth_essay_rubric.docx",
+          "url": "#",
+          "size": 540000
+        }
+      ],
+      "createdAt": "2026-07-03T13:03:42.201Z"
+    }
+  },
+  "submissions": {
+    "subm-1": {
+      "id": "subm-1",
+      "assignmentId": "assign-1",
+      "assignmentTitle": "Quadratic Equations Worksheet",
+      "studentId": "student-1",
+      "studentName": "Alice Cooper",
+      "className": "Grade 10-A",
+      "subjectName": "Mathematics",
+      "dueDate": "2026-07-10T13:03:42.201Z",
+      "files": [
+        {
+          "name": "alice_math_solutions.pdf",
+          "url": "#",
+          "size": 2450000
+        }
+      ],
+      "comments": "I solved all the problems but I was a bit confused about problem 7. Hope my steps are right!",
+      "submittedAt": "2026-07-07T11:03:42.201Z",
+      "status": "submitted"
+    },
+    "subm-2": {
+      "id": "subm-2",
+      "assignmentId": "assign-3",
+      "assignmentTitle": "Shakespearean Essay",
+      "studentId": "student-1",
+      "studentName": "Alice Cooper",
+      "className": "Grade 10-A",
+      "subjectName": "English",
+      "dueDate": "2026-07-06T13:03:42.201Z",
+      "files": [
+        {
+          "name": "macbeth_ambition_essay_alice.pdf",
+          "url": "#",
+          "size": 1850000
+        }
+      ],
+      "comments": "Here is my analysis of Macbeth's ambition. Really enjoyed this assignment!",
+      "submittedAt": "2026-07-05T13:03:42.201Z",
+      "status": "graded",
+      "marks": 92,
+      "feedback": "Excellent essay, Alice! Your thesis is clear, and you have provided deep textual analysis of the soliloquies.",
+      "aiGrammarCheck": "Grammar is 98% accurate. Detected a couple of minor comma splices on Page 3, but overall composition and style are highly polished.",
+      "aiSummary": "The student provides a solid analytical defense of Macbeth's inner psychological decline driven by Lady Macbeth's persuasion, matching the Shakespearean prompts correctly.",
+      "aiSuggestedMarks": 94,
+      "aiFeedback": "Strong composition and vocabulary. Consider refining the paragraph transition on page 2 for smoother structural cohesion."
+    },
+    "subm-3": {
+      "id": "subm-3",
+      "assignmentId": "assign-1",
+      "assignmentTitle": "Quadratic Equations Worksheet",
+      "studentId": "student-2",
+      "studentName": "Bob Dylan",
+      "className": "Grade 10-A",
+      "subjectName": "Mathematics",
+      "dueDate": "2026-07-10T13:03:42.201Z",
+      "files": [],
+      "status": "pending"
+    },
+    "subm-4": {
+      "id": "subm-4",
+      "assignmentId": "assign-2",
+      "assignmentTitle": "Newton's Laws Lab Report",
+      "studentId": "student-1",
+      "studentName": "Alice Cooper",
+      "className": "Grade 10-A",
+      "subjectName": "Physics",
+      "dueDate": "2026-07-12T13:03:42.201Z",
+      "files": [],
+      "status": "pending"
+    },
+    "subm-5": {
+      "id": "subm-5",
+      "assignmentId": "assign-3",
+      "assignmentTitle": "Shakespearean Essay",
+      "studentId": "student-2",
+      "studentName": "Bob Dylan",
+      "className": "Grade 10-A",
+      "subjectName": "English",
+      "dueDate": "2026-07-06T13:03:42.201Z",
+      "files": [],
+      "status": "overdue"
+    },
+    "subm-1783431833285-custom": {
+      "id": "subm-1783431833285-custom",
+      "assignmentId": "custom",
+      "assignmentTitle": "dsd",
+      "studentId": "user-1783431223120",
+      "studentName": "asim",
+      "className": "Grade 10-A",
+      "subjectName": "Mathematics",
+      "dueDate": "2026-07-07T13:43:53.285Z",
+      "files": [
+        {
+          "name": "download.jpg",
+          "url": "/uploads/1783431824427-download.jpg",
+          "size": 7942
+        }
+      ],
+      "comments": "sds",
+      "submittedAt": "2026-07-07T13:43:53.285Z",
+      "status": "submitted",
+      "teacherId": "teacher-1",
+      "teacherName": "Mr. John Doe"
+    }
+  },
+  "announcements": {
+    "ann-1": {
+      "id": "ann-1",
+      "title": "School Sports Day 2026",
+      "content": "The Annual School Sports Day is scheduled for next Friday, July 17th. Participation is highly encouraged. Regular classes will be suspended for the day.",
+      "authorName": "Principal Arthur Pendelton",
+      "authorRole": "Admin",
+      "createdAt": "2026-07-05T13:03:42.201Z"
+    },
+    "ann-2": {
+      "id": "ann-2",
+      "title": "Mid-term Exam Schedule Released",
+      "content": "The mid-term examination timetable is now available on the school bulletin board. Exams will commence from August 1st. Make sure to download your study guides early.",
+      "authorName": "Principal Arthur Pendelton",
+      "authorRole": "Admin",
+      "createdAt": "2026-07-07T13:03:42.201Z"
+    }
+  },
+  "notifications": {
+    "not-1": {
+      "id": "not-1",
+      "userId": "student-1",
+      "title": "New Assignment Posted",
+      "message": "Mr. John Doe posted: Quadratic Equations Worksheet. Due in 3 days.",
+      "read": false,
+      "createdAt": "2026-07-07T09:03:42.201Z",
+      "type": "assignment"
+    },
+    "not-2": {
+      "id": "not-2",
+      "userId": "student-1",
+      "title": "Assignment Graded",
+      "message": "Mrs. Jane Smith graded your Shakespearean Essay. Mark: 92/100.",
+      "read": false,
+      "createdAt": "2026-07-06T15:03:42.201Z",
+      "type": "grade"
+    },
+    "not-1783431833285-hal6": {
+      "id": "not-1783431833285-hal6",
+      "userId": "teacher-1",
+      "title": "New Homework Submitted",
+      "message": "asim uploaded homework: 'dsd' in Mathematics.",
+      "read": true,
+      "createdAt": "2026-07-07T13:43:53.285Z",
+      "type": "grade"
+    }
+  },
+  "activityLogs": [
+    {
+      "id": "log-1783431833286-krne",
+      "userId": "user-1783431223120",
+      "userName": "asim",
+      "action": "Submit Custom Homework",
+      "details": "Uploaded custom homework 'dsd'",
+      "timestamp": "2026-07-07T13:43:53.286Z"
+    },
+    {
+      "id": "log-1783431223120-jgmx",
+      "userId": "user-1783431223120",
+      "userName": "asim",
+      "action": "Sign Up",
+      "details": "Registered as a student",
+      "timestamp": "2026-07-07T13:33:43.120Z"
+    },
+    {
+      "id": "log-1783430845472-gmqu",
+      "userId": "admin-mavia",
+      "userName": "Admin Mavia",
+      "action": "System Initialization",
+      "details": "Admin account for maviasemail@gmail.com pre-seeded automatically.",
+      "timestamp": "2026-07-07T13:27:25.472Z"
+    },
+    {
+      "id": "log-1",
+      "userId": "admin-1",
+      "userName": "Principal Arthur Pendelton",
+      "action": "System Bootstrapped",
+      "details": "School Homework Management System successfully pre-seeded with initial academic records.",
+      "timestamp": "2026-07-02T13:03:42.201Z"
+    },
+    {
+      "id": "log-2",
+      "userId": "teacher-1",
+      "userName": "Mr. John Doe",
+      "action": "Create Assignment",
+      "details": "Created assignment 'Quadratic Equations Worksheet' for Grade 10-A",
+      "timestamp": "2026-07-06T13:03:42.201Z"
+    },
+    {
+      "id": "log-3",
+      "userId": "student-1",
+      "userName": "Alice Cooper",
+      "action": "Submit Homework",
+      "details": "Submitted assignment solution 'alice_math_solutions.pdf' for Quadratic Equations Worksheet",
+      "timestamp": "2026-07-07T11:03:42.201Z"
+    }
+  ],
+  "attendance": {
+    "att-1": {
+      "id": "att-1",
+      "studentId": "student-1",
+      "studentName": "Alice Cooper",
+      "classId": "class-1",
+      "className": "Grade 10-A",
+      "date": "2026-07-07",
+      "status": "present"
+    },
+    "att-2": {
+      "id": "att-2",
+      "studentId": "student-2",
+      "studentName": "Bob Dylan",
+      "classId": "class-1",
+      "className": "Grade 10-A",
+      "date": "2026-07-07",
+      "status": "late"
+    },
+    "att-3": {
+      "id": "att-3",
+      "studentId": "student-3",
+      "studentName": "Charlie Brown",
+      "classId": "class-2",
+      "className": "Grade 11-B",
+      "date": "2026-07-07",
+      "status": "present"
+    }
+  }
+}

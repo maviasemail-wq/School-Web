@@ -1,0 +1,6 @@
+{
+  "name": "School Homework Management System",
+  "description": "A complete School Homework Management System with dashboards for Students, Teachers, and Admins, featuring AI grammar checking, grade suggestions, secure authentication, calendars, file uploads, and notification systems.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
